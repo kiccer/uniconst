@@ -1,7 +1,6 @@
 interface UniconstItem {
     label: string
     value: string | number
-    color: string
     [key: string]: any
 }
 
